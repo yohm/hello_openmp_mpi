@@ -29,3 +29,4 @@ mpirun -np 4 ./sum_mpi.out 1000000000
 - For consistent timing, keep compiler flags and thread counts fixed when comparing runs.
 - Executables should use the `.out` suffix to match `.gitignore`.
 - You can pass `N` as a command-line argument to control the loop size.
+- For VS Code IntelliSense (`mpi.h` / OpenMP), run the task `gen: compile_commands` when needed.
